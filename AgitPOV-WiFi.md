@@ -5,7 +5,7 @@ Howto install the [ESP8266 Library](https://learn.sparkfun.com/tutorials/esp8266
 
 Howto install the [FastLED Library](http://www.instructables.com/id/Import-a-Code-Library-to-Arduino/)
 
-Howto install the [Wemos D1 mini driver](https://www.wemos.cc/product/d1-mini.html)
+Howto install the [Wemos D1 mini driver](https://wiki.wemos.cc/downloads)
 
 [FR]
 Cette version utilise une puce ESP8266 qui permet de programmer un mot à partir de n'importe quelle connexion WiFi.  Les DELs RVB seront pré-assemblées pour que les ateliers se concentrent sur la sélection des mots que nous aimerions voir dans nos roues de vélo, et de passer plus de temps à parcourir la ville.  Les batteries sont rechargeables donc les POVs seront utiles plus longtemps et finalement, nous travaillons avec un designer industriel qui va développer un boitier résistant, imperméable et facile à placer et retirer des rayons. Tous les fichiers sont ici et nous produisons les plaquettes et les boitiers sous peu!
