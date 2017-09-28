@@ -1,5 +1,7 @@
 ![banner image](https://github.com/alx-1/AgitPOV_WiFi/blob/master/AgitPOV_WiFi_banner.jpg)
-AgitPOV WiFi - Nouvelle version en développement / Nueva versión en desarollo / New version in development
+AgitPOV WiFi 
+
+Dependencies :
 
 Howto install the [ESP8266 Library](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon)
 
